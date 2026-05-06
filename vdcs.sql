@@ -198,3 +198,17 @@ set @total_price = 500000;
 call last_price(@total_price, 'bhyt');
 
 select @total_price;
+
+call last_price(@total_price, 'vip');
+
+select @total_price;
+
+call last_price(@total_price, 'thuong');
+
+select @total_price;
+
+set @total_price = -500000;
+
+call last_price(@total_price, 'bhyt');
+
+select @total_price;
